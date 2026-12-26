@@ -5,6 +5,8 @@ Each herdsman release names the herdr release it is built on. Versions are herds
 
 ## Unreleased
 
+## [0.4.1] - 2026-12-26
+
 Based on herdr 0.9.5 (`2ecf19a9`), as 0.4.0 is.
 
 ### Fixed
