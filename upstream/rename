@@ -121,6 +121,7 @@ KEEP = [
     "docs/next/website/src/content/docs/about.mdx",
     "docs/next/website/src/content/docs/presets.mdx",
     "scripts/release",
+    "src/app/api/plugins/manifest/missing.rs",
     "src/app/api/plugins/manifest/plugin_versions.rs",
     "src/build_info/base.rs",
     "upstream",

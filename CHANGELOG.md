@@ -5,6 +5,13 @@ Each herdsman release names the herdr release it is built on. Versions are herds
 
 ## Unreleased
 
+Based on herdr 0.9.5 (`2ecf19a9`), as 0.4.0 is.
+
+### Fixed
+
+- Linking or installing a plugin written for herdr says that herdsman does not support it, instead of
+  "No such file or directory". A folder with no `herdsman-plugin.toml` at all is named in the error.
+
 ## [0.4.0] - 2026-11-22
 
 Based on herdr 0.9.5 (`2ecf19a9`), as 0.3.0 is.

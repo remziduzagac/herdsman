@@ -500,6 +500,14 @@ marked `// fork: plugin versions`.
 | `--version` | `main.rs` |
 | Docs | `plugins.mdx`, `socket-api.mdx` |
 
+### Missing plugin manifest
+
+herdsman does not support plugins written for herdr. Linking or installing a folder that has no
+`herdsman-plugin.toml` names the missing file, and says so when the folder holds a `herdr-plugin.toml`.
+`app/api/plugins/manifest/missing.rs` builds the error, keeping herdr's `plugin_manifest_not_found` code,
+and holds the tests. It names herdr, so `upstream/rename` keeps it (KEEP). `app/api/plugins/manifest.rs`
+carries the hooks, marked `// fork: missing manifest`.
+
 ### Agents panel collapse
 
 The agents panel collapses to its header, from a click on its title or `keys.toggle_agent_panel`
