@@ -38,9 +38,9 @@ Signed apt, dnf and pacman repositories, Windows, Nix and manual downloads are c
 ## How it differs from herdr
 
 herdsman is its own app: its binary, `~/.config/herdsman`, socket, `HERDSMAN_*` environment
-variables and agent hooks carry its name, so it runs beside herdr without sharing anything. On top
-of herdr it adds stacked panes, equal pane sizes, tab presets, worktree sections, a collapsible
-agents panel and more.
+variables and agent hooks carry its name, so it runs beside herdr without sharing anything. For the
+same reason, herdsman does not support plugins written for herdr. On top of herdr it adds stacked
+panes, equal pane sizes, tab presets, worktree sections, a collapsible agents panel and more.
 [What herdsman adds](https://remziduzagac.github.io/herdsman/docs/what-herdsman-adds/) lists every
 feature with the release it arrived in.
 
