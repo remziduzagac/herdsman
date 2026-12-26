@@ -9,7 +9,7 @@ herdsman is built on [herdr](https://github.com/herdrdev/herdr) and keeps taking
 
 - **It is a separate app.** The `herdsman` binary, `~/.config/herdsman`, its socket, its `HERDSMAN_*` environment variables and its agent hooks all carry herdsman's name. herdsman and herdr run side by side on the same machine and share nothing: herdsman reads its own config, and its sessions are its own. *0.1.0*
 - **Agent integrations are installed again for herdsman.** `herdsman integration install claude` (or another agent) sets up the hooks that report to herdsman; herdr's own integrations keep reporting to herdr. See [Integrations](/docs/integrations/). *0.1.0*
-- **Plugins written for herdr work.** A plugin manifest may give `min_herdr_version` instead of `min_herdsman_version`, and herdsman checks it against the herdr release it is built on, which `herdsman --version` prints on its second line. See [Plugins](/docs/plugins/). *0.1.0*
+- **Plugins written for herdr are not supported.** herdsman looks for a `herdsman-plugin.toml` manifest, gives plugins `HERDSMAN_*` variables and is called as `herdsman`, so a herdr plugin, with its `herdr-plugin.toml`, `HERDR_*` variables and calls to `herdr`, does not load. A herdsman plugin may still give `min_herdr_version`, which herdsman checks against the herdr release it is built on, as `herdsman --version` prints on its second line. See [Plugins](/docs/plugins/). *0.1.0*
 
 ## Panes and tabs
 
